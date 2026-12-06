@@ -1,0 +1,4 @@
+# Kişisel ayarlar (ntfy kanal adı, telefon numarası, API anahtarı) ve sohbet özetleri içeren log
+ayarlar.json
+*.log
+__pycache__/

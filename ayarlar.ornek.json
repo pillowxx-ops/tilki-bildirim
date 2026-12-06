@@ -1,0 +1,12 @@
+{
+  "acik": true,
+  "kanal": "ntfy",
+  "oncelik": 4,
+  "bosta_dakika": 3,
+  "ntfy_sunucu": "https://ntfy.sh",
+  "ntfy_kanal": "TAHMIN-EDILMESI-ZOR-BIR-AD-YAZ",
+  "whatsapp": {
+    "telefon": "+905XXXXXXXXX",
+    "apikey": "CALLMEBOT-API-ANAHTARIN"
+  }
+}
